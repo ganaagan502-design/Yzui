@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Есүйд 💖</title>
+
+<style>
+body{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ height:100vh;
+ font-family:sans-serif;
+ background:#ffdbe6;
+ text-align:center;
+}
+
+.box{
+ background:white;
+ padding:30px;
+ border-radius:20px;
+}
+
+button{
+ padding:12px 20px;
+ margin:10px;
+ font-size:16px;
+ border:none;
+ border-radius:10px;
+ cursor:pointer;
+}
+
+#yes{background:#ff4d88;color:white;}
+#no{background:#999;color:white;}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background music -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/rtOvBOTyX00?autoplay=1&loop=1&playlist=rtOvBOTyX00">
+</iframe>
+
+<div class="box">
+<h2>💖 Есүй надтай Valentine болох уу? 💖</h2>
+
+<button id="yes" onclick="yes()">ТИЙМ 💕</button>
+<button id="no" onmouseover="move()">ҮГҮЙ</button>
+
+<p id="msg"></p>
+</div>
+
+<script>
+function yes(){
+ document.getElementById("msg").innerHTML =
+ "Есүйг зөвшөөрсөнд би маш их баяртай байна 😍💖";
+}
+
+function move(){
+ let btn=document.getElementById("no");
+ btn.style.position="absolute";
+ btn.style.top=Math.random()*80+"%";
+ btn.style.left=Math.random()*80+"%";
+}
+</script>
+
+</body>
+</html>
